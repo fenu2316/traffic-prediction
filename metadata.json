@@ -1,0 +1,6 @@
+{
+  "name": "OptiTraff AI",
+  "description": "Premium AI-powered traffic prediction and route optimization platform for individuals, fleet managers, and urban planners.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Traffic Prediction", "Route Optimization", "Incident Detection", "Fleet Analytics"]
+}
